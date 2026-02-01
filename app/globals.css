@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg: #FFFFFF;
+    --fg: #37352F;
+    --sidebar: #F7F7F5;
+    --border: #E9E9E8;
+    --primary: #E16259; /* Notion orange/red accent */
+  }
+
+  .dark {
+    --bg: #191919;
+    --fg: #D4D4D4;
+    --sidebar: #202020;
+    --border: #2F2F2F;
+    --primary: #FF7B72;
+  }
+
+  body {
+    @apply bg-bg text-fg font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .text-subtle {
+    @apply text-gray-500 dark:text-gray-400;
+  }
+}
+

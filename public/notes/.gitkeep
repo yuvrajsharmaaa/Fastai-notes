@@ -1,0 +1,2 @@
+# Place your converted HTML notebooks here
+# Run: jupyter nbconvert --to html notes/*.ipynb --output-dir public/notes/
